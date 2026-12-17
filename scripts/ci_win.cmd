@@ -17,5 +17,10 @@ cmake .. ^
     -DPLOTLY_PLOTTER_WRITE_JUNIT:BOOL=ON
 
 cmake --build . --config Release --parallel
+if errorlevel 1 (
+    echo Parallel build failed. Retrying the build without parallelism.
+    cmake --build . --config Release --parallel 1
+    if errorlevel 1 exit /b 1
+)
 
 ctest -V --build-config Release
