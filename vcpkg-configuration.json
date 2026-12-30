@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg-tool/main/docs/vcpkg-configuration.schema.json",
   "default-registry": {
     "kind": "builtin",
-    "baseline": "67972e92edd181d433927b42d8ab4bfa52ac164a"
+    "baseline": "921e53b74dbbd9d399d7152262ee9fde9e51d361"
   },
   "registries": [],
   "overlay-triplets": ["./vcpkg_conf/triplets"]
