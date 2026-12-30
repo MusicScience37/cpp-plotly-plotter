@@ -60,6 +60,7 @@ For details, see
 ### Prerequisites
 
 - Install [Visual Studio](https://visualstudio.microsoft.com/)
+- Install [uv](https://docs.astral.sh/uv/getting-started/installation/)
 
 ### Steps
 
@@ -76,7 +77,7 @@ For details, see
    Execute the following command in the directory of this project.
 
    ```shell
-   poetry sync
+   uv sync
    ```
 
 3. Install chromium in Playwright.
@@ -84,7 +85,7 @@ For details, see
    Execute the following command in the directory of this project.
 
    ```shell
-   poetry run playwright install chromium
+   uv run playwright install chromium
    ```
 
 4. Open the directory of this project with Visual Studio.
