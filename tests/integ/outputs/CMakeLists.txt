@@ -17,10 +17,10 @@ else()
     set(CATCH2_REPORT_OPTIONS -r console)
 endif()
 
-if(POETRY_EXECUTABLE)
+if(UV_EXECUTABLE)
     add_test(
         NAME ${PROJECT_NAME}_test_integ_outputs
-        COMMAND ${POETRY_EXECUTABLE} run python tests/integ/outputs/run_test.py
+        COMMAND ${UV_EXECUTABLE} run python tests/integ/outputs/run_test.py
                 --build_dir ${CMAKE_BINARY_DIR}
         WORKING_DIRECTORY ${${UPPER_PROJECT_NAME}_SOURCE_DIR})
 else()

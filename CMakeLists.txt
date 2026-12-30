@@ -90,10 +90,10 @@ set(CMAKE_EXPORT_COMPILE_COMMANDS
 include(CppWarningFlags)
 include(ConfigureSanitizer)
 include(ConfigureCcache)
-include(poetry)
+include(uv)
 if(${UPPER_PROJECT_NAME}_BUILD_DOC OR ${UPPER_PROJECT_NAME}_TESTING)
-    if(NOT POETRY_EXECUTABLE)
-        message(FATAL_ERROR "Documentation and tests requires poetry.")
+    if(NOT UV_EXECUTABLE)
+        message(FATAL_ERROR "Documentation and tests requires uv.")
     endif()
 endif()
 
